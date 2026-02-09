@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Temperature Converter</h1>
+      <label>
+        Fahrenheit to celsius:
+        <input
+          type="number"
+          id="fahrenheit"
+          placeholder="Enter Fahrenheit..."
+        />
+      </label> 
+      <label>
+        Celsius to fahrenheit:
+        <input type="number" id="celsius" placeholder="Enter Celsius..." />
+      </label>
+      <div id="result" class="result"></div>
+      <button onclick="convertTemperature()">Click here to convert</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
